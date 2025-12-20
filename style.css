@@ -7,7 +7,7 @@
 .row1 {
   width: 1000px;
   height: 100px;
-  background: #e91e63;
+  background: linear-gradient(135deg, #8CE4FF, #0046FF);
   font-size: 50px;
   text-align: center;
 }
